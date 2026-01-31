@@ -1,10 +1,7 @@
-﻿# Default ignored files
+﻿.idea/
+# Default ignored files
 /shelf/
 /workspace.xml
-/encodings.xml
-/modules.xml
-/tum-web-lab1.iml
-/vcs.xml
 
 # Editor-based HTTP Client requests
 /httpRequests/
